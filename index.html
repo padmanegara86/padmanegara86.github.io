@@ -57,10 +57,11 @@
   @keyframes nudge{0%,100%{transform:translateY(-1px)}50%{transform:translateY(2px)}}
   .btn-secondary{background:var(--card2);color:var(--blue)}
   .btn-secondary:hover{background:#3A3A3C}
-  .hero-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+  .hero-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px auto 0;max-width:520px}
+  .hero-btns .btn{width:100%;min-width:0;white-space:nowrap}
   .hero-figure{margin:48px 0 0}
   .hero-figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px}
-  @media(max-width:560px){.hero{padding:44px 0 52px}.hero-label{font-size:11px;letter-spacing:.18em;gap:10px}.hero-label span{margin-right:-.18em}.hero-label::before,.hero-label::after{width:26px}.hero-figure{margin:28px auto 0;max-width:300px}.hero-figure img{aspect-ratio:16/9;object-position:center;border-radius:14px}}
+  @media(max-width:560px){.hero{padding:44px 0 52px}.hero-label{font-size:11px;letter-spacing:.18em;gap:10px}.hero-label span{margin-right:-.18em}.hero-label::before,.hero-label::after{width:26px}.hero-figure{margin:28px auto 0;max-width:300px}.hero-figure img{aspect-ratio:16/9;object-position:center;border-radius:14px}.hero-btns{gap:10px}.hero-btns .btn{padding:12px 8px;font-size:15px;gap:6px;min-height:54px}.hero-btns .btn>svg{width:17px;height:17px}.btn-primary .btn-ic{width:20px;height:20px}.btn-primary .btn-ic svg{width:12px;height:12px}}
   section{padding:72px 0} @media(max-width:560px){section{padding:52px 0}}
   .sec-head{text-align:center;margin-bottom:40px}
   .sec-head .tick{width:48px;height:4px;border-radius:4px;background:var(--blue);margin:0 auto 18px}
